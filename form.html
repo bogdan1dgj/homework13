@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lobster&family=Play:wght@400;700&display=swap');
+    </style>
+</head>
+
+<body>
+    <h1>Реєстрація</h1>
+    <div class="forma">
+        <form action="/submit" method="post">
+            <br>
+            <label for="name">Ім'я</label>
+            <input type="text" id="name" name="user_name" required>
+            <br>
+            <label for="mail">Пошта</label>
+            <input type="email" id="mail" name="user_mail" required>
+            <br>
+            <label for="password">Пароль</label>
+            <input type="password" id="password" name="user_password" required>
+            <br>
+            <label for="password">Підтвердіть Пароль</label>
+            <input type="password" id="correct_password" name="user_password" required>
+            <br>
+            <div class="genderr">
+                <label for="male">Чоловік</label>
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Жінка</label>
+                <input type="radio" id="female" name="gender" value="female" required>
+            </div>
+            <br>
+            <label for="country">Країна</label>
+            <select id="country" name="user_country">
+                <option value="ukraine">Україна</option>
+                <option value="usa">США</option>
+                <option value="france">Франція</option>
+                <option value="poland">Польща</option>
+                <option value="mexico">Мексика</option>
+            </select>
+            <br>
+            <div class="yee">
+                <label for="subscribe"><span>Згода з умавами</span></label>
+                <input type="checkbox" id="subscribe" name="user_subscribe" required>
+            </div>
+            <br>
+            <input type="submit" value="Зареєструватися" class="butt">
+        </form>
+    </div>
+</body>
+
+</html>
